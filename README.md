@@ -1706,6 +1706,8 @@ The accompanying survey uses a three-stage pipeline: keyword-based retrieval, re
 
 - **ADAGE**: "ADAGE: A generic two-layer framework for adaptive agent based modelling", `arXiv 2025.01`. [[Paper](https://arxiv.org/abs/2501.09429v1)]
 
+- **WonderEcon**: "WonderEcon: An Interactive LLM-Agent System for Simulating Economies", `EMNLP 2026.11`. [[Paper](https://aclanthology.org/2026.emnlp-demos.77/)]
+
 ---
 </details>
 
